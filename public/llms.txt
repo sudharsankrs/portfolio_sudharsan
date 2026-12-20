@@ -1,0 +1,15 @@
+# Sudharsan
+> Software Engineer & Systems Builder
+
+- Website: https://sudharsan.dev
+- GitHub: https://github.com/sudharsan
+- LinkedIn: https://www.linkedin.com/in/sudharsan/
+- Email: hello@sudharsan.dev
+
+## Primary Pages
+- Home: /
+- Projects: /projects/
+- Resume / CV: /resume/
+- Writing: /blog/
+- About: /about/
+- Contact: /contact/
