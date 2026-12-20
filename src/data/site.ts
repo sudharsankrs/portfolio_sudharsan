@@ -74,6 +74,8 @@ export interface EducationItem {
   period: string;
 }
 
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
 /**
  * Single source of truth for Sudharsan's portfolio.
  * Edit this file to customize every section, badge detail, link, project,
@@ -99,7 +101,7 @@ export const SITE = {
   location: "India",
   email: "hello@sudharsan.dev",
   status: "Open to software engineering, full-stack & product builder roles",
-  avatar: "/avatar.svg",
+  avatar: `${BASE_PATH}/avatar.svg`,
   githubUsername: "sudharsan",
   spotify: {
     enabled: true,

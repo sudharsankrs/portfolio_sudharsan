@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { Loader2, MousePointer2 } from "lucide-react";
+import { BASE_PATH } from "@/data/site";
 
 declare global {
   interface Window {
@@ -34,7 +35,7 @@ function loadSwarmScript(): Promise<Window["__swarmRebuild"] | null> {
     }
     const script = document.createElement("script");
     script.id = SCRIPT_ID;
-    script.src = "/cursor-craft/swarm.js";
+    script.src = `${BASE_PATH}/cursor-craft/swarm.js`;
     script.async = true;
     script.onload = () => resolve(window.__swarmRebuild ?? null);
     script.onerror = () => {

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Check, Copy, Github, Linkedin, Mail, Music2, RotateCw, Twitter } from "lucide-react";
-import { SITE } from "@/data/site";
+import { BASE_PATH, SITE } from "@/data/site";
 import {
   buildFallbackContributions,
   normalizeContributions,
@@ -700,12 +700,12 @@ export function HeroBadgeStage() {
                       >
                         writing
                       </Link>
-                      <Link
-                        href="/llms.txt"
+                      <a
+                        href={`${BASE_PATH}/llms.txt`}
                         className="rounded-md border border-[var(--border)] bg-[var(--bg-surface)]/70 px-2.5 py-1 hover:border-[var(--accent-border)] transition-colors"
                       >
                         llms.txt
-                      </Link>
+                      </a>
                     </div>
                   </div>
 

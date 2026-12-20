@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { ArrowUp, Check, Copy } from "lucide-react";
-import { SITE } from "@/data/site";
+import { BASE_PATH, SITE } from "@/data/site";
 
 export function Footer() {
   const [copied, setCopied] = useState(false);
@@ -122,9 +122,9 @@ export function Footer() {
                   </a>
                 </li>
                 <li>
-                  <Link href="/llms.txt" className="hover:text-[var(--text-primary)] transition-colors">
+                  <a href={`${BASE_PATH}/llms.txt`} className="hover:text-[var(--text-primary)] transition-colors">
                     llms.txt
-                  </Link>
+                  </a>
                 </li>
               </ul>
             </div>

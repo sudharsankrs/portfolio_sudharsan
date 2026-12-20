@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 import { useTheme } from "next-themes";
 import { useEffect, useState } from "react";
 import { Menu, Moon, Search, Sun, X } from "lucide-react";
-import { SITE } from "@/data/site";
+import { BASE_PATH, SITE } from "@/data/site";
 
 const NAV_LINKS = [
   { href: "/", label: "index" },
@@ -102,12 +102,12 @@ export function Navbar() {
             </kbd>
           </button>
 
-          <Link
-            href="/llms.txt"
+          <a
+            href={`${BASE_PATH}/llms.txt`}
             className="hidden lg:inline-flex items-center rounded-full border border-[var(--border)] px-2.5 py-1 font-mono text-[11px] text-[var(--text-muted)] hover:text-[var(--text-primary)] hover:border-[var(--border-strong)] transition-colors"
           >
             llms.txt
-          </Link>
+          </a>
 
           <button
             type="button"
